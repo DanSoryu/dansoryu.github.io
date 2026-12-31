@@ -1,17 +1,11 @@
 (() => {
   "use strict";
   const canvas = document.getElementById("firework-canvas");
-  const toggle = document.getElementById("firework-toggle");
-  const label = document.getElementById("firework-label");
   const ctx = canvas.getContext("2d");
-  if (!ctx) { toggle.hidden = true; return; }
+  if (!ctx) return;
 
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
   let enabled = !motion.matches;
-  try {
-    const saved = localStorage.getItem("fuegos-activos");
-    if (saved !== null) enabled = saved === "true" && !motion.matches;
-  } catch {}
   let width = 0, height = 0, frame = 0, previous = 0, nextLaunch = 0;
   let rockets = [], sparks = [];
   const colors = ["#ffd18a", "#ff9dc4", "#c7a5ff", "#91d9ff", "#f6e7b0", "#9ce5cb"];
@@ -104,9 +98,6 @@
     frame = requestAnimationFrame(draw);
   }
   function sync() {
-    toggle.setAttribute("aria-pressed", String(!enabled));
-    toggle.setAttribute("aria-label", enabled ? "Pausar fuegos artificiales" : "Activar fuegos artificiales");
-    label.textContent = enabled ? "Pausar fuegos" : "Activar fuegos";
     if (enabled && !document.hidden) {
       if (!frame) { previous = 0; frame = requestAnimationFrame(draw); }
     } else {
@@ -116,11 +107,6 @@
       ctx.clearRect(0, 0, width, height);
     }
   }
-  toggle.addEventListener("click", () => {
-    enabled = !enabled;
-    try { localStorage.setItem("fuegos-activos", String(enabled)); } catch {}
-    sync();
-  });
   motion.addEventListener("change", () => { enabled = !motion.matches; sync(); });
   document.addEventListener("visibilitychange", sync);
   addEventListener("resize", resize);

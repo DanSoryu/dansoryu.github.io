@@ -48,14 +48,6 @@ body::before {
   position: fixed; inset: 0; width: 100%; height: 100%;
   pointer-events: none; z-index: 0;
 }
-.firework-toggle {
-  position: fixed; right: 14px; bottom: 14px; z-index: 5;
-  display: inline-flex; align-items: center; gap: 7px;
-  border: 1px solid #e9c58e65; border-radius: 30px;
-  padding: 8px 12px; color: #f5d8a5; background: #21182eeb;
-  box-shadow: 0 3px 14px #09061155; font-size: 11px;
-}
-.firework-toggle span:first-child { font-size: 17px; line-height: 1; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; cursor: pointer; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
@@ -149,9 +141,6 @@ h1 em { color: var(--rose); font-weight: 400; }
     linear-gradient(120deg, #fff8eb, #faeddf);
   box-shadow: 0 22px 65px #06051466, 0 0 0 5px #e6c49419;
 }
-.letter-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #b58c794d; padding-bottom: 16px; margin-bottom: 25px; color: #805b59; }
-.letter-top span:first-child { font-size: 10px; letter-spacing: .2em; text-transform: uppercase; font-weight: 700; }
-.letter-top span:last-child { font: 27px var(--serif); }
 .letter h2 { color: #79445e; font: italic clamp(43px, 7vw, 75px) var(--serif); letter-spacing: -.045em; }
 .letter p { font: 18px/1.82 var(--serif); margin: 0 0 1.15em; }
 .letter .salutation { color: #795263; font-style: italic; font-size: 21px; margin: 4px 0 1.4em; }

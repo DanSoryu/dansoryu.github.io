@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e25">
+  <meta name="description" content="Una carta de Año Nuevo de Daniel para María Fernanda.">
+  <title>Para mi princesa · Daniel y María Fernanda</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="fotos.js"></script>
+  <script defer src="fuegos.js"></script>
+  <script defer src="carta.js"></script>
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <div class="fireworks" aria-hidden="true"></div>
+  <canvas id="firework-canvas" aria-hidden="true"></canvas>
+  <button id="firework-toggle" class="firework-toggle" type="button" aria-label="Pausar fuegos artificiales" aria-pressed="false">
+    <span aria-hidden="true">✦</span><span id="firework-label">Pausar fuegos</span>
+  </button>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Daniel y María Fernanda, inicio">D<span>♡</span>F</a>
+    <nav aria-label="Secciones de la carta">
+      <a href="#tiempo">Nuestro tiempo</a>
+      <a href="#carta">La carta</a>
+      <a href="#recuerdos">Recuerdos</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="line"></span> Año Nuevo · 2026 → 2027</div>
+        <h1>Para mi<br><em>princesa</em></h1>
+        <p class="dedication">María Fernanda</p>
+        <p class="intro">De Daniel para ti, con todo mi corazón. Por este año que compartimos y por todos los días que todavía sueño vivir a tu lado.</p>
+        <div class="hero-actions">
+          <a class="primary" href="#carta">Leer mi carta <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#recuerdos">Ver nuestros recuerdos <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="portrait-scene">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="spark spark-one" aria-hidden="true">✦</span>
+        <span class="spark spark-two" aria-hidden="true">✧</span>
+        <figure class="portrait">
+          <img id="cover" src="fotos/recuerdo-058.webp" alt="Daniel y María Fernanda juntos">
+          <figcaption><span>Daniel &amp; María Fernanda</span><b>♡</b></figcaption>
+        </figure>
+        <div class="date-tag"><span>Desde</span><strong>07 · 03 · 2026</strong></div>
+      </div>
+    </section>
+
+    <section class="time-section" id="tiempo" aria-labelledby="time-title">
+      <div class="section-heading">
+        <div class="eyebrow"><span class="line"></span> Nuestra historia</div>
+        <h2 id="time-title">El tiempo contigo</h2>
+        <p>Desde aquel 7 de marzo de 2026 en que me dijiste que sí.</p>
+      </div>
+      <div class="counter" aria-label="Tiempo de relación">
+        <div><strong id="years">0</strong><span>Años</span></div>
+        <div><strong id="months">0</strong><span>Meses</span></div>
+        <div><strong id="days">0</strong><span>Días</span></div>
+        <div><strong id="hours">00</strong><span>Horas</span></div>
+        <div><strong id="minutes">00</strong><span>Minutos</span></div>
+        <div><strong id="seconds">00</strong><span>Segundos</span></div>
+      </div>
+      <div class="new-year"><span aria-hidden="true">✦</span> <span id="new-year-text">Cuenta regresiva de Año Nuevo</span> <span aria-hidden="true">✦</span></div>
+    </section>
+
+    <section class="letter-wrap" id="carta">
+      <article class="letter">
+        <div class="letter-top"><span>Correspondencia de Año Nuevo</span><span>♡</span></div>
+        <h2>Mi princesa,</h2>
+        <p class="salutation">Mi niña hermosa, mi amor.</p>
+        <p>Hoy, en el último día del año, quiero abrirte mi corazón y decirte todo eso que a veces siento tan fuerte que me cuesta encontrar las palabras para explicarlo. Quiero que te tomes un ratito para leer esto, porque hoy he querido escribirte con toda la sinceridad que tengo dentro, pensando en ti, en nosotros y en todo lo que significa para mí haber compartido este año contigo.</p>
+        <p>Me puse a recordar todo lo que te he escrito durante estos meses. Mis cartas, mis mensajes, las palabras que te dediqué en cada aniversario, las promesas que te hice y todas esas veces en las que intenté explicarte lo enamorado que estoy de ti. Y mientras lo recordaba, me di cuenta de algo muy bonito. Cada vez que te he escrito, he sentido que te estaba entregando un pedacito de mi corazón, y hoy tengo ganas de entregarte un poquito más.</p>
+        <p>Qué bonito ha sido este año contigo, mi cielo.</p>
+        <p>Si pudiera hablar con el Daniel que estaba tan nervioso antes de invitarte a salir, con aquel que se preguntaba si tú sentirías algo parecido a lo que él estaba sintiendo, le diría que se tranquilizara un poquito. Le contaría que aquella niña de los ojos marrones tan hermosos iba a convertirse en alguien inmensamente importante para él. Que aquel 7 de marzo recibiría una de las respuestas más bonitas de su vida y la guardaría para siempre. Que meses después estaría aquí, a punto de despedir el año, escribiéndole una carta a la mujer con la que sueña casarse.</p>
+        <p>Y si aquel Daniel me preguntara si todo esto ha valido la pena, le diría que sí, mi amor. Que volvería a pasar por aquellos nervios, por la emoción de esperarte y por las ganas de verte sonreír. Que volvería a preguntarte si quieres ser mi novia con el corazón latiéndome igual de fuerte.</p>
+        <p>Porque qué suerte la mía que hayas sido tú.</p>
+        <p>Entre tantas personas que pude haber conocido, entre tantas circunstancias que pudieron haber sido diferentes, tuve la fortuna de encontrarte. Y lo más hermoso es que, con el paso del tiempo, he podido conocerte un poquito más y encontrar cada vez más razones para amarte.</p>
+        <p>Me sigue encantando tu cabello, tus grandes ojos marrones, tus cachetitos y esa sonrisa tan hermosa que tienes. Me encanta tu voz, la tranquilidad que me da escucharte y la emoción con la que me cuentas las cosas que te gustan. Me hace sonreír acordarme de tus historias, de tus datos curiosos, de cuando me hablas de cosas como el Ark y yo termino pensando en lo linda que te ves cuando algo te apasiona.</p>
+        <p>Pero hay algo que quisiera que entendieras todavía más, Fer. Te amo profundamente por la mujer que eres.</p>
+        <p>Admiro tu corazón, tu nobleza, tu sensibilidad y lo mucho que te esfuerzas por salir adelante. Admiro tu manera de pensar, tu inteligencia y esa fortaleza que tienes incluso cuando estás cansada. Me siento orgulloso de ti por todo lo que haces, también por esas cosas que quizá nadie alcanza a ver y que a ti te cuestan tanto.</p>
+        <p>Quisiera que pudieras mirarte un momentito con los ojos con los que yo te miro. Que sintieras lo valiosa que eres, lo capaz que eres y lo mucho que mereces que te quieran bonito. Y cuando tengas un día en el que te cueste reconocer todo eso en ti, espero poder estar cerquita para recordártelo, abrazarte y escucharte cuanto necesites.</p>
+        <p>Gracias, mi amor, por dejarme conocer tus partes más sensibles. Por la confianza que me tienes al compartir conmigo tus preocupaciones, tus ilusiones y tus pensamientos. Sé que abrir el corazón a alguien requiere valor, y quiero que siempre puedas sentirte tranquila al hacerlo conmigo. Quiero aprender a escucharte mejor, incluso cuando me cueste entender lo que estás sintiendo. Quiero saber acompañarte de la manera en que tú lo necesites.</p>
+        <p>También quiero abrirte mi corazón y decirte que a veces me da miedo equivocarme contigo. Me da miedo que mi terquedad, mis palabras o alguna de mis actitudes puedan lastimar a la persona que tanto amo. Sé que tengo cosas que mejorar, y quiero hacerme responsable de ellas. Si algún día me equivoco, quiero tener la humildad de escucharte, reconocerlo y cambiar aquello que te haya hecho daño. Me importa muchísimo cómo te sientes a mi lado, mi cielo. Quiero que mi manera de amarte te dé confianza con el paso de los años.</p>
+        <p>Gracias por tu paciencia conmigo, por tu cariño y por el espacio que me haces en tu vida. Gracias por cada conversación en la que me has dejado conocer un poquito más tu mundo, por cada risa que hemos compartido y por todos esos momentos en los que me has hecho sentir querido.</p>
+        <p>Me gusta saber que ahora, cuando me pasa algo bonito, pienso en contártelo. Que veo flores y me acuerdo de ti. Que encuentro alguna tontería que creo que te gustaría y me dan ganas de mandártela. Que a veces estoy haciendo cualquier cosa y de repente me acuerdo de tu sonrisa. Te has ido haciendo presente en mis días de una manera tan natural que me da muchísima ternura darme cuenta de ello.</p>
+        <p>Y ahora que estamos terminando el año, mi princesa, quiero hablarte también de lo que sueño contigo.</p>
+        <p><strong>Te veo como mi futura esposa, Fer.</strong> Te veo como la mujer con la que quiero compartir mi vida, formar una familia y construir nuestro hogar. Cuando pienso en la posibilidad de tener hijos algún día, me emociona imaginarte como su mamá. Me imagino el cariño con el que los abrazarías, lo mucho que aprenderían de tu corazón y lo orgulloso que me sentiría de verte enseñarles a ser buenas personas. Y pienso en el padre y en el compañero que quiero llegar a ser para estar a la altura de esa familia que sueño construir contigo.</p>
+        <p>Me ilusiona imaginar el día en que pueda llamarte mi esposa. Imaginar tus ojitos mirándome mientras nos prometemos seguir juntos, y pensar que detrás de ese momento estarán todos los días que habremos vivido para llegar hasta ahí. Me emociona pensar en todo lo que tendríamos que aprender, trabajar y construir juntos antes de ese día.</p>
+        <p>Somos jóvenes, mi amor. Todavía tenemos tantas cosas por descubrir, tantos sueños por perseguir y tantas decisiones importantes por tomar. Hay días en los que quizá ni siquiera sabemos bien qué queremos hacer con nuestro propio futuro, y entiendo que eso puede dar miedo. Yo también siento incertidumbre cuando pienso en los años que vienen.</p>
+        <p>Pero hay algo que tengo muy claro. Quiero descubrir la vida a tu lado.</p>
+        <p>Quiero verte cumplir tus metas, celebrar tus logros y acompañarte mientras encuentras tu camino. Quiero que tengas la libertad de perseguir todo aquello que te ilusione, que nunca sientas que para amarme tienes que dejar de ser tú. Me haría inmensamente feliz saber que puedes contar conmigo mientras creces, así como yo espero seguir creciendo a tu lado.</p>
+        <p>Quiero que mi hogar seas tú, mi cielo. Que cuando estemos juntos podamos sentir esa paz de llegar a un lugar donde tenemos la confianza de ser quienes somos. Y también quiero ser hogar para ti. Que puedas contarme lo que te preocupa, quedarte en silencio si estás cansada, llorar si lo necesitas y reírte conmigo hasta que nos duela el estómago.</p>
+        <p>Quiero que seamos un equipo, mi amor. Que cuando lleguen los problemas podamos sentarnos a hablar y recordar que los dos queremos cuidar lo que tenemos. Que en nuestra relación nunca nos falte el respeto, ni la confianza para decirnos cuando algo nos duele. Que podamos pedirnos perdón de corazón, aprender de nuestros errores y tratarnos con cariño incluso cuando pensemos diferente.</p>
+        <p>Sé que habrá días grises. Días en los que estemos cansados, en los que nos cueste entendernos o en los que las preocupaciones de la vida nos pesen demasiado. No puedo prometerte que siempre voy a saber qué decir o cómo resolverlo todo. Sí quiero prometerte mi esfuerzo por escucharte, por hablarte con honestidad y por buscar contigo una manera de salir adelante.</p>
+        <p>Si algún día la vida se te hace muy pesada, quiero poder abrazarte sin apurarte a estar bien. Si necesitas llorar, quiero darte mi hombro. Si necesitas espacio, quiero respetarlo. Y cuando seas tú quien tenga un día bonito, quiero estar ahí para escucharte contarme cada detalle, con esa emoción tuya que tanto me gusta.</p>
+        <p>Y sabes qué más me ilusiona, mi niña hermosa. Los días comunes contigo.</p>
+        <p>Me imagino despertando a tu lado, todavía con sueño, preguntándote cómo dormiste. Me imagino llegando a casa después de un día largo y encontrándome con tu sonrisa. Preparando algo de comer juntos, riéndonos porque algo nos salió mal, preguntándonos cómo nos fue y terminando en una conversación que se alarga mucho más de lo que pensábamos.</p>
+        <p>Me imagino un hogar con nuestras cosas, nuestras fotografías y nuestras pequeñas costumbres. Un lugar lleno de recuerdos que solo tú y yo sepamos explicar. Quiero que, aunque pasen los años y tengamos responsabilidades, sigamos encontrando tiempo para nosotros. Que nunca dejemos de buscarnos para darnos un abrazo, de hacernos detalles porque sí, de salir a alguna parte juntos y de mirarnos con esa emoción que hoy siento cada vez que voy a verte.</p>
+        <p>Quiero seguir enamorándome de ti, mi amor. Quiero que me sigas enamorando con tu manera de ser y que yo siga encontrando formas de enamorarte a ti. Quiero seguir preguntándote por tus sueños, descubriendo qué cosas te hacen feliz y prestando atención a esos pequeños detalles que a veces dices sin darte cuenta de cuánto significan para mí.</p>
+        <p>Y si Dios nos lo permite, algún día vamos a mirar todo lo que construimos y nos vamos a decir, con una sonrisa y con el corazón llenito de recuerdos.</p>
+        <blockquote>“Mira, mi amor, lo conseguimos”.</blockquote>
+        <p>Me emociona imaginar ese momento. Pensar en nosotros mirando hacia atrás, recordando lo jóvenes que éramos cuando empezamos y reconociendo todo el amor, la paciencia y el esfuerzo que pusimos para llegar hasta ahí.</p>
+        <p>Quiero que recuerdes que todas las promesas que te he hecho siguen en pie, mi princesa. Las que te escribí en mis cartas, las que te dije con toda la emoción del momento y las que quizá hasta tú ya habías olvidado. Yo quiero seguir llevándolas conmigo. Quiero que con cada año que pase mis acciones les den más valor a esas palabras.</p>
+        <p>Te prometí cuidarte y quiero seguir aprendiendo a hacerlo. Te prometí apoyarte en tus sueños y quiero celebrar contigo cada paso que des. Te prometí estar en las buenas y en las malas, y quiero que, cuando lleguen los días difíciles, puedas sentir mi mano cerca y saber que mi cariño por ti sigue ahí.</p>
+        <p>Te quiero cuando tengamos mucho y cuando tengamos poco. Cuando podamos darnos todos los gustos y cuando tengamos que esforzarnos para alcanzar lo que soñamos. Te quiero en los días en los que todo nos salga bonito y en aquellos en los que nos toque respirar hondo, abrazarnos y volver a intentarlo.</p>
+        <p>Te quiero hoy, cuando todavía estamos comenzando, y deseo de todo corazón poder quererte toda mi vida.</p>
+        <p>Y si me preguntas cuál es mi mayor deseo para los años que vienen, mi amor, creo que sería este.</p>
+        <blockquote>Juntar miles de días comunes contigo.</blockquote>
+        <p>Ver cómo van cambiando nuestros rostros con los años. Escuchar las historias que ya nos sabemos de memoria y seguir riéndonos juntos. Verte cumplir años, abrazarte en cada cumpleaños y decirte lo hermosa que sigues siendo. Imaginar que un día estaremos viejitos y que tu cabello empezará a ponerse canoso, y que yo todavía tendré ganas de acercarme a ti, tomarte de la mano y decirte cuánto te amo.</p>
+        <p>No necesito imaginar un para siempre perfecto, mi cielo. Lo que más deseo es tener la oportunidad de vivir todos esos años contigo, con sus alegrías, sus dificultades, sus sorpresas y sus días tranquilos. Quiero conocerte a través de cada etapa de tu vida y que tú también puedas conocer al hombre en el que me voy convirtiendo.</p>
+        <p>No me imagino una vida en la que no pueda compartir contigo mis alegrías, mis preocupaciones y mis sueños. Cuando pienso en mi futuro, estás tú. Y aunque sé que los dos tenemos que elegir libremente el camino que queremos recorrer, quiero que tengas la certeza de que yo deseo seguir construyendo ese futuro contigo.</p>
+        <p>Hoy le doy gracias a Dios por haberte encontrado. Le agradezco por tu vida, por tu corazón y por la oportunidad de amarte. Y le pido que nos dé sabiduría para cuidarnos, paciencia para comprendernos y fortaleza para salir adelante cuando las cosas se pongan difíciles. Le pido que, si así lo permite y si los dos seguimos deseándolo, podamos cumplir esos sueños que hoy me hacen tanta ilusión.</p>
+        <p>Gracias por este año, mi amor.</p>
+        <p>Gracias por aquel sí del 7 de marzo. Gracias por todo lo que vino después. Por las conversaciones, las risas, los abrazos, las miradas y los recuerdos que ya son nuestros. Gracias por permitirme acompañarte y por hacerme sentir tan feliz de ser tu novio.</p>
+        <p>Me da una nostalgia bonita despedir este año. Me da ternura pensar en el Daniel que empezó estos meses sin imaginar todo lo que iba a sentir por ti. Y me hace muy feliz saber que, después de todo este tiempo, todavía me emociono al verte, todavía quiero contarte mis cosas y todavía me quedo pensando en lo mucho que te amo.</p>
+        <p>Mañana empezará otro año, mi princesa. Habrá días que todavía no conocemos y recuerdos que aún no tienen fecha. Yo espero poder llenarlos contigo de momentos bonitos, de apoyo, de confianza y de muchísimo amor.</p>
+        <p>Y antes de que termine este año quiero decírtelo una vez más, con todo lo que soy.</p>
+        <p>Te amo, María Fernanda. Te amo por tu corazón, por tu manera de ser, por tu fortaleza y por tu sensibilidad. Te amo por la mujer que eres hoy y me emociona descubrir en quién te convertirás con el paso del tiempo.</p>
+        <p>Eres mi niña hermosa, mi compañera, mi persona favorita y la mujer con la que sueño compartir mi vida. Si pudiera volver al día en que nos conocimos, volvería a acercarme a ti. Volvería a invitarte a salir, a ponerme nervioso y a preguntarte si quieres ser mi novia. Y cuando me dijeras que sí, te abrazaría con todas las ganas de alguien que ya sabe la suerte tan grande que está teniendo.</p>
+        <p><strong>Feliz fin de año, mi amor.</strong></p>
+        <p>Que este sea el primero de muchísimos años que podamos despedir juntos. Que algún día tengamos tantas historias que contar que nos falte tiempo para recordarlas todas. Y que, sin importar cuántos años hayan pasado, nunca nos falten las ganas de cuidarnos y de seguir eligiéndonos.</p>
+        <p>Te amo con toda mi alma, mi futura esposa, mi niña hermosa. Qué suerte tan bonita la mía haberte encontrado. 💗</p>
+        <div class="signature"><span>Con todo mi corazón,</span><strong>Tu Dani ♡</strong></div>
+        <p class="postscript">P. D. Si hoy pudiera pedir un deseo antes de que termine el año, pediría tener muchos más días contigo. Y cuando llegaran, procuraría aprovechar cada uno para hacerte sentir lo amada que eres. ❤️</p>
+      </article>
+    </section>
+
+    <section class="gallery-section" id="recuerdos">
+      <div class="section-heading">
+        <div class="eyebrow"><span class="line"></span> Nuestro álbum</div>
+        <h2>Pedacitos de nosotros</h2>
+        <p>Fotos que guardan un poquito de todo lo que hemos vivido.</p>
+      </div>
+      <div class="gallery" id="gallery"></div>
+      <button class="primary gallery-toggle" id="gallery-toggle" type="button" hidden>Ver todas las fotos</button>
+    </section>
+    <footer><span class="footer-mark">D ♡ F</span><p>Para mi niña hermosa, con amor.</p><a href="#inicio">Volver al inicio ↑</a></footer>
+  </main>
+  <dialog id="lightbox" aria-label="Foto del álbum">
+    <button class="close" id="close" aria-label="Cerrar foto">×</button>
+    <button class="prev" id="prev" aria-label="Foto anterior">‹</button>
+    <img id="large-photo" alt="">
+    <button class="next" id="next" aria-label="Foto siguiente">›</button>
+    <p id="photo-caption"></p>
+  </dialog>
+</body>
+</html>

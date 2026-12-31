@@ -61,7 +61,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-
 .brand { font-size: 28px; white-space: nowrap; }
 .brand span { color: var(--rose); margin: 0 3px; }
 nav { display: flex; gap: 30px; color: var(--muted); font-size: 13px; }
-nav a:hover, .text-link:hover, footer a:hover { color: var(--gold); }
+nav a:hover, footer a:hover { color: var(--gold); }
 main { position: relative; z-index: 1; }
 .hero {
   max-width: 1240px; margin: auto; padding: 72px 54px 80px;
@@ -80,7 +80,6 @@ h1 { font-size: clamp(70px, 8.2vw, 116px); line-height: .91; letter-spacing: -.0
 h1 em { color: var(--rose); font-weight: 400; }
 .dedication { font: italic clamp(23px, 3vw, 39px) var(--serif); color: var(--gold); }
 .intro { color: var(--muted); max-width: 460px; line-height: 1.75; font-size: 16px; margin-top: 22px; }
-.hero-actions { margin-top: 27px; display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
 .primary {
   display: inline-flex; align-items: center; justify-content: center; gap: 15px;
   border: 0; border-radius: 100px; padding: 14px 23px;
@@ -89,7 +88,6 @@ h1 em { color: var(--rose); font-weight: 400; }
   box-shadow: 0 5px 24px #e5a9c326;
 }
 .primary:hover { filter: brightness(1.08); }
-.text-link { color: var(--muted); font-size: 14px; }
 .portrait-scene { position: relative; display: grid; place-items: center; min-height: 395px; isolation: isolate; }
 .orbit { position: absolute; z-index: -1; border: 1px solid #e8c59542; border-radius: 50%; pointer-events: none; }
 .orbit-one { width: 90%; aspect-ratio: 1; transform: rotate(-20deg) scaleY(.94); }
